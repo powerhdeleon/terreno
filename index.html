@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terreno en venta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <span class="logo">Terreno</span>
+      <div>
+        <a href="#opciones">Opciones</a>
+        <a href="#galeria">Fotos</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+    <div class="hero-content">
+      <p class="tag">En venta</p>
+      <h1>Terreno a la vuelta de Estación Tetlán</h1>
+      <p class="sub">Precio súper bajo. Disponible completo o dividido.</p>
+      <a href="#opciones" class="btn">Ver opciones</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="datos">
+      <div><strong>193.30 m²</strong><span>Superficie total</span></div>
+      <div><strong>2 lotes</strong><span>Lote 15 y Lote 16</span></div>
+      <div><strong>Tren ligero</strong><span>Misma cuadra que estación Tetlán</span></div>
+    </section>
+
+    <section class="section descripcion">
+      <h2>Sobre el terreno</h2>
+      <p>Terreno en venta a precio súper bajo, a la vuelta de la estación del tren ligero Tetlán, en la misma cuadra.</p>
+      <ul>
+        <li><strong>Bardeado y circulado</strong> con ladrillo y cimiento, para que no lo invadan.</li>
+        <li><strong>Ya genera ingresos:</strong> actualmente se usa como pensión.</li>
+        <li><strong>Ideal para inversión o para fincar.</strong></li>
+      </ul>
+    </section>
+
+    <section id="opciones" class="section">
+      <h2>Formas de compra</h2>
+      <div class="plano" id="plano"></div>
+      <div class="opciones" id="opciones-lista"></div>
+      <img src="fotos/plano.png" alt="Plano de los lotes 15 y 16" class="plano-img" id="plano-img">
+    </section>
+
+    <section id="galeria" class="section">
+      <h2>Fotos</h2>
+      <div class="galeria" id="galeria-lista"></div>
+    </section>
+
+    <section class="section">
+      <h2>Ubicación</h2>
+      <iframe class="mapa" src="https://maps.google.com/maps?q=20.659284,-103.274992&z=17&output=embed" loading="lazy" allowfullscreen></iframe>
+      <p class="como-llegar"><a href="https://maps.app.goo.gl/c4HKj5FUuE5swFmj9" target="_blank" class="btn">Cómo llegar</a></p>
+    </section>
+
+    <section id="contacto" class="section contacto">
+      <h2>¿Te interesa?</h2>
+      <p>Opción seleccionada: <strong id="seleccion">Ninguna</strong></p>
+      <p class="contacto-nombre">Contacto: <strong>Héctor de León</strong></p>
+      <div class="contacto-botones">
+        <a id="whatsapp" class="btn" target="_blank">WhatsApp 33 2999 4215</a>
+        <a href="tel:+523327372642" class="btn btn-outline">Llamar 33 2737 2642</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox"><img alt=""></div>
+
+  <footer>© <span id="year"></span> Terreno en venta</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
