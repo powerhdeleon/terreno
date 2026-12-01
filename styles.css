@@ -143,7 +143,24 @@ a { color: inherit; text-decoration: none; }
   cursor: pointer;
 }
 .lightbox.abierto { display: flex; }
-.lightbox img { max-width: 90%; max-height: 90%; }
+.lightbox img { max-width: 90%; max-height: 90%; cursor: default; }
+.lightbox button {
+  position: absolute;
+  background: rgba(255,255,255,.15);
+  color: #fff;
+  border: 0;
+  font-size: 2.5rem;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  cursor: pointer;
+  line-height: 1;
+}
+.lightbox button:hover { background: rgba(255,255,255,.3); }
+.lightbox .prev { left: 1rem; top: 50%; transform: translateY(-50%); }
+.lightbox .next { right: 1rem; top: 50%; transform: translateY(-50%); }
+.lightbox .cerrar { top: 1rem; right: 1rem; font-size: 2rem; }
+.lightbox.sin-flechas .flecha { display: none; }
 
 footer {
   text-align: center;
