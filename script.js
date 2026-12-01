@@ -4,9 +4,9 @@ const TELEFONO = "523329994215";
 const lotes = ["Lote 16", "Lote 15"];
 
 const opciones = [
-  { nombre: "Terreno completo (lotes 15 y 16)", medida: "193.30 m²", precio: "$2,126,190", descripcion: "Los dos lotes juntos en una sola compra.", lotes: [0, 1] },
-  { nombre: "Lote 16", medida: "125.01 m²", precio: "$1,375,150", descripcion: "El lote más grande.", lotes: [0] },
-  { nombre: "Lote 15", medida: "68.29 m²", precio: "$751,150", descripcion: "El lote más chico.", lotes: [1] },
+  { nombre: "Terreno completo (lotes 15 y 16)", medida: "193 m² · 12.31 × 16.00 m", precio: "$2,123,000", descripcion: "Los dos lotes juntos en una sola compra.", lotes: [0, 1] },
+  { nombre: "Lote 16", medida: "125 m² · 8.00 × 15.70 m", precio: "$1,375,000", descripcion: "El lote más grande.", lotes: [0] },
+  { nombre: "Lote 15", medida: "68 m² · 4.30 × 16.00 m", precio: "$748,000", descripcion: "El lote más chico.", lotes: [1] },
 ];
 
 const fotos = Array.from({ length: 12 }, (_, i) => `fotos/foto${i + 1}.jpeg`);
