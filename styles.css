@@ -80,8 +80,9 @@ a { color: inherit; text-decoration: none; }
 .descripcion p { margin-bottom: 1.5rem; max-width: 700px; }
 .descripcion ul { list-style: none; display: grid; gap: .8rem; }
 .descripcion li { padding-left: 1.2rem; border-left: 3px solid var(--accent); }
-.descripcion li.destacado {
-  padding: 1rem 1.2rem;
+.aviso {
+  margin-top: 2rem;
+  padding: 1rem 1.5rem;
   border: 2px solid var(--accent);
   border-radius: 8px;
   background: #fff;
